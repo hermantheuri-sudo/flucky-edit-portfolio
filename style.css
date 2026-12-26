@@ -23,7 +23,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+  font-family: Barlow, Bahnschrift, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
